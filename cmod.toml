@@ -13,3 +13,4 @@ cxx_standard = "17"
 [build]
 type = "static-lib"
 include_dirs = ["include"]
+exclude = ["**/*.cppm", "**/*.cpp"]
