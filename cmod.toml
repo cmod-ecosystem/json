@@ -1,16 +1,36 @@
 [package]
-name = "github.com/nlohmann/json"
+name = "nlohmann_json"
 version = "3.12.0"
 edition = "2023"
-description = "JSON for Modern C++"
-authors = ["Niels Lohmann"]
-license = "MIT"
+authors = []
+
+[module]
+name = "com.github.cmod_ecosystem.json"
+root = "src/lib.cppm"
+
+[dependencies]
+
+[dev-dependencies]
+
+[build-dependencies]
+
+[features]
+
+[compat]
+cpp = ">=11"
+platforms = []
 
 [toolchain]
 compiler = "clang"
-cxx_standard = "17"
+cxx_standard = "11"
 
 [build]
 type = "static-lib"
-include_dirs = ["include"]
-exclude = ["**/*.cppm", "**/*.cpp"]
+parallel = true
+incremental = true
+include_dirs = []
+extra_flags = []
+sources = []
+exclude = []
+
+[target]
