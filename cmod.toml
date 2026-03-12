@@ -6,7 +6,7 @@ authors = []
 
 [module]
 name = "com.github.cmod_ecosystem.json"
-root = "src/lib.cppm"
+root = "src/modules/json.cppm"
 
 [dependencies]
 
@@ -22,7 +22,7 @@ platforms = []
 
 [toolchain]
 compiler = "clang"
-cxx_standard = "11"
+cxx_standard = "20"
 
 [build]
 type = "static-lib"
